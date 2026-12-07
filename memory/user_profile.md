@@ -19,6 +19,7 @@
 - IDE utama: TRAE Work untuk coding (bukan CLI tool lain).
 - Strategi routing model: model murah/gratis untuk task ringan-menengah, model kuat untuk task kompleks. Mas Wondho sadar sendiri jam penggunaan model — TIDAK perlu diingatkan aturan jam di rules.
 - Keyword kontrol: KERJAKAN, LANJUT, ULTRATHINK, KONSUL, SKIP PLAN, REVISION, EXPLAIN, Stop, Undo.
+- Git hanya saat diminta: tanpa instruksi eksplisit, agent TIDAK commit/push/deploy dan TIDAK menawarkannya tiap akhir respons (rules v2.1, 2026-12-08).
 
 ## 4. Langganan AI Aktif
 - Z.ai GLM Coding Plan **Max-Monthly Legacy V2**: $80/bln (Max $160 × 50% Migration Discount, harga TERKUNCI — jangan ganti plan), auto-renew aktif.

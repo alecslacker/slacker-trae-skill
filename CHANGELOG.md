@@ -3,6 +3,12 @@
 Semua perubahan penting repo ini didokumentasikan di sini.
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/); penomoran versi pakai `vY.M.D` (tanggal rilis) selama repo belum memakai git tag.
 
+## [v26.12.08] — 2026-12-08
+
+### Diubah
+- **Rules v2.1 — "Git hanya saat diminta"** (`trae-rules.md` + `AGENTS.md`): bagian baru sebelum "Isolasi Antar Sesi" — DILARANG commit/push/deploy/buat branch-tag-PR tanpa instruksi eksplisit, DILARANG rutin menawarkan commit-push-deploy di akhir respons, jangan bahas perubahan Git milik sesi lain. Bullet "Satu sesi satu branch" direvisi: commit per path hanya bila diminta; perubahan menggantung sesi lain tidak boleh di-commit/push/stash. Latar belakang: keluhan antar-sesi selalu membahas commit-push-deploy. Terapkan: `.\scripts\install.ps1` (step 3) atau paste ulang isi `trae-rules.md` ke Settings → Rules, lalu mulai chat baru.
+- **`memory/user_profile.md`**: preferensi "Git hanya saat diminta" ditambahkan di §3 (Tool Utama & Alur Kerja).
+
 ## [v26.11.29] — 2026-11-29
 
 Total skill: **437** (48 kurasi + 94 plugin + 295 GitHub).
