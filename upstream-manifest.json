@@ -3,6 +3,24 @@
   "_cara_kerja": "Setiap entri: folder = nama folder di skills/, repo = owner/name GitHub, metode = latest_tag|latest_commit, terakhir_dicek & upstream_terakhir diisi otomatis oleh script (jangan edit manual).",
   "entries": [
     {
+      "folder": "imagegen",
+      "repo": "openai/codex",
+      "metode": "latest_commit",
+      "juga_mencakup": [],
+      "catatan": "Sample skill resmi OpenAI Codex (Apache-2.0, path codex-rs/skills/src/assets/samples/imagegen): generate/edit gambar raster via API image OpenAI, skrip image_gen.py + remove_chroma_key.py, referensi prompting & image-api. Import 2026-12-08 via raw.githubusercontent main (12 file). Jejak upstream: commit 0ebe69a '[codex] Update imagegen system skill (#18852)'.",
+      "terakhir_dicek": "2026-12-08",
+      "upstream_terakhir": "0ebe69a"
+    },
+    {
+      "folder": "video-shotcraft",
+      "repo": "Vincentwei1021/video-shotcraft",
+      "metode": "latest_tag",
+      "juga_mencakup": [],
+      "catatan": "Skill video produk sinematik (Apache-2.0, ~24k stars): Remotion, 124 shot recipe cards, beat sync, sound design, Motion Workbench, export JianYing/CapCut CN. Import 2026-12-08 dari tarball main (1.499 file, 65 MB; folder .github di-skip). Pre-release tercatat di repo (2 releases/2 tags); cek upstream ulang sebelum update massal.",
+      "terakhir_dicek": "2026-12-08",
+      "upstream_terakhir": "main-2026-12-08"
+    },
+    {
       "folder": "caveman",
       "repo": "JuliusBrussee/caveman",
       "metode": "latest_tag",

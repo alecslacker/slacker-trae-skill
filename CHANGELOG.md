@@ -5,6 +5,14 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/); penom
 
 ## [v26.12.08] — 2026-12-08
 
+### Ditambahkan
+- **`imagegen`** (dari `openai/codex` `codex-rs/skills/src/assets/samples/imagegen`, Apache-2.0): generate/edit gambar raster via API image OpenAI — skrip `image_gen.py` + `remove_chroma_key.py`, referensi prompting/image-api/cli (12 file). Terdaftar di upstream-manifest (commit `0ebe69a`).
+- **`video-shotcraft`** (dari `Vincentwei1021/video-shotcraft` main, Apache-2.0, ~24k stars): video produk sinematik dengan Remotion — 124 shot recipe cards, beat sync, sound design, Motion Workbench, export JianYing/CapCut CN (1.499 file, 65 MB; folder `.github` upstream di-skip). Terdaftar di upstream-manifest.
+- Total skill: **437 → 439** (48 kurasi + 94 plugin + 297 GitHub). `INVENTORY.md` diregenerasi `update-inventory.ps1`; marker skill-count di 9 dokumen ikut 439.
+- `.gitignore`: folder kerja `_tmp-import/` dikecualikan.
+
+## [v26.12.08-rules] — 2026-12-08
+
 ### Diubah
 - **Rules v2.1 — "Git hanya saat diminta"** (`trae-rules.md` + `AGENTS.md`): bagian baru sebelum "Isolasi Antar Sesi" — DILARANG commit/push/deploy/buat branch-tag-PR tanpa instruksi eksplisit, DILARANG rutin menawarkan commit-push-deploy di akhir respons, jangan bahas perubahan Git milik sesi lain. Bullet "Satu sesi satu branch" direvisi: commit per path hanya bila diminta; perubahan menggantung sesi lain tidak boleh di-commit/push/stash. Latar belakang: keluhan antar-sesi selalu membahas commit-push-deploy. Terapkan: `.\scripts\install.ps1` (step 3) atau paste ulang isi `trae-rules.md` ke Settings → Rules, lalu mulai chat baru.
 - **`memory/user_profile.md`**: preferensi "Git hanya saat diminta" ditambahkan di §3 (Tool Utama & Alur Kerja).

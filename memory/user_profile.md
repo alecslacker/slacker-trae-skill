@@ -1,4 +1,4 @@
-﻿# USER PROFILE — MAS WONDHO
+# USER PROFILE — MAS WONDHO
 > Diperbarui total: 2026-09-03 • +§9 Spesifikasi PC 2026-11-24. Struktur tematik (bukan kronologis) agar efisien dibaca tiap sesi.
 
 ## 1. Identitas & Preferensi
@@ -29,7 +29,7 @@
 - Spec model: context 1M, max output 128K; GLM-5.3 thinking selalu on (3 level: low/med/high).
 
 ## 5. Ecosystem Skills & MCP
-- **Total 437<!--skill-count:437--> skill terpasang.** Komponen utama:
+- **Total 439<!--skill-count:439--> skill terpasang.** Komponen utama:
   - Blog engine claude-blog v2.2.0 (32 skill blog*, 5 agents) — trigger: tulis blog, audit SEO, topic cluster.
   - DevOps-Security 163 skill (BagelHole, MIT) — trigger: k8s, vault, hardening, compliance. Script .sh Linux-only.
   - Marketing-Skills v2.5.1 (Cesarjoquin): 45 skill (copywriting, cro, ai-seo, analytics, launch, emails, dst) + folder `marketing-tools` (REGISTRY.md pendamping utk link ../../tools/). CLI npm/Redis TIDAK diinstall — hanya markdown.

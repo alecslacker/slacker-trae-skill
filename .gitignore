@@ -22,3 +22,6 @@ hasil-tes-9router/
 # OS
 Thumbs.db
 .DS_Store
+
+# Folder kerja import skill sementara (tarball/clone upstream)
+_tmp-import/

@@ -1,4 +1,4 @@
-﻿# SKILL INVENTORY — 437 Skill (Auto-Generated)
+﻿# SKILL INVENTORY — 439 Skill (Auto-Generated)
 
 > **JANGAN EDIT MANUAL** — di-regenerate oleh scripts/update-inventory.ps1
 > (dipanggil otomatis oleh collect.ps1 step 2.6) tiap ada skill tambah/kurang.
@@ -6,7 +6,7 @@
 > + upstream-manifest.json.
 > Cek update skill GitHub eksternal: .\scripts\check-upstream.ps1
 
-Diperbarui: 2026-11-29 | Total: **437** skill
+Diperbarui: 2026-12-08 | Total: **439** skill
 
 ## Ringkasan Sumber
 
@@ -14,7 +14,7 @@ Diperbarui: 2026-11-29 | Total: **437** skill
 |---|---|---|
 | Kurasi pack / internal | 48 | Manual — skill standalone terkurasi + buatan sendiri |
 | Plugin resmi TRAE | 94 | scripts/export-plugins.ps1 (-Force untuk timpa) |
-| Repo GitHub eksternal | 295 | scripts/check-upstream.ps1 |
+| Repo GitHub eksternal | 297 | scripts/check-upstream.ps1 |
 
 ## Kurasi Pack / Internal (48)
 
@@ -120,7 +120,7 @@ TRAE-only tidak diekspor; format: nama skill — plugin asal).
 - writing-plans — superpowers
 - writing-skills — superpowers
 
-## Repo GitHub Eksternal (295)
+## Repo GitHub Eksternal (297)
 
 Sumber + versi tercatat di upstream-manifest.json. Keluarga skill dikelompokkan per repo asal.
 
@@ -460,4 +460,12 @@ Sumber + versi tercatat di upstream-manifest.json. Keluarga skill dikelompokkan 
 ### morluto/rea (rea-agents-6.10.1, dicek 2026-11-21)
 
 - reverse-engineer-anything
+
+### openai/codex (0ebe69a, dicek 2026-12-08)
+
+- imagegen
+
+### Vincentwei1021/video-shotcraft (main-2026-12-08, dicek 2026-12-08)
+
+- video-shotcraft
 

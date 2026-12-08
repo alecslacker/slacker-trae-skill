@@ -123,4 +123,4 @@ Satu project bisa dijalankan beberapa sesi sekaligus. Agar sesi A tidak menyentu
 
 ## Saat Skill Tidak Tersedia
 
-Agent non-TRAE tidak memiliki 437<!--skill-count:437--> skill TRAE. Jika task menyentuh domain yang sudah didistilasi di [.knowledge.md](.knowledge.md) (anti-slop, PRD, blog, Playwright, Laravel), kerjakan manual mengikuti distilasi tersebut — jangan improvisasi menyimpang.
+Agent non-TRAE tidak memiliki 439<!--skill-count:439--> skill TRAE. Jika task menyentuh domain yang sudah didistilasi di [.knowledge.md](.knowledge.md) (anti-slop, PRD, blog, Playwright, Laravel), kerjakan manual mengikuti distilasi tersebut — jangan improvisasi menyimpang.
