@@ -221,6 +221,14 @@ Setiap artefak hasil kerja agent — plugin, kode, dokumen, deck, gambar — WAJ
 - **Prefix/namespace**: semua fungsi/hook/namespace/class karya baru pakai `dci_` / `DCI\` / `Dci` (wajib di WordPress/PHP, dianjurkan di project lain yang belum punya konvensi).
 - Berlaku identik di TRAE, ZCode, Claude Code, dan Codex.
 
+## Git — Hanya Saat Diminta
+
+Urusan Git adalah keputusan Mas Wondho, bukan penutup otomatis task. Berlaku di SEMUA sesi dan project:
+
+- DILARANG commit, push, deploy, atau membuat branch/tag/PR tanpa instruksi eksplisit pada task yang berjalan. Task selesai = LAPOR hasil, bukan commit.
+- DILARANG rutin menawarkan/menyerukan commit-push-deploy di akhir respons. Lapor hasil cukup sekali; jangan mengulang laporan sebagai tawaran commit.
+- Jangan membahas atau mengusulkan commit atas perubahan Git milik sesi lain (lihat Isolasi Antar Sesi).
+
 ## Isolasi Antar Sesi (Multi-Session Paralel)
 
 Satu project bisa dijalankan beberapa sesi sekaligus. Agar sesi A tidak menyentuh/melanjutkan pekerjaan sesi B:
