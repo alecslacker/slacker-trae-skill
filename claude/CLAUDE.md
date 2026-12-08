@@ -134,7 +134,7 @@ Satu project bisa dijalankan beberapa sesi sekaligus. Agar sesi A tidak menyentu
 - **WAJIB deklarasi scope di respons pertama**: sesi ini hanya mengerjakan [fitur X] di [folder/file Y].
 - **Git worktree = solusi utama**: `scripts/worktree-baru.ps1 -Fitur "nama-fitur"` (di repo trae-skills) membuat folder + branch terpisah per fitur; jalankan sesi Claude Code di folder worktree itu.
 - **Satu folder tetap dipakai bersama**: perubahan working tree di luar scope deklarasi adalah milik sesi lain — DILARANG dibaca, dilanjutkan, ditanyakan, atau di-commit. `git status`/`git diff` hanya untuk file dalam scope sendiri.
-- **Satu sesi satu branch, satu scope.** Commit per path (`git add <path>`, bukan `git add .`); commit perubahan menggantung sebelum pindah sesi. Dokumen dinamai per fitur: `plan-[nama-fitur].md`.
+- **Satu sesi satu branch, satu scope.** Bila Mas Wondho meminta commit, commit per path (`git add <path>`, bukan `git add .`). Perubahan menggantung milik sesi lain DILARANG di-commit, di-push, atau di-stash tanpa persetujuan pemiliknya. Dokumen dinamai per fitur: `plan-[nama-fitur].md`.
 
 ## Konten Indonesia/Jawa
 
