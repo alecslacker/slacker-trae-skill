@@ -5,6 +5,9 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/); penom
 
 ## [v26.12.08] — 2026-12-08
 
+### Diubah
+- **Rules v2.2 — "WAJIB worktree per sesi"** (`trae-rules.md`, `AGENTS.md`, varian claude/zcode/codex, memory user_profile §3): di project Git, setiap sesi WAJIB bekerja di worktree + branch sendiri via `scripts/worktree-baru.ps1` di awal sesi; DILARANG mengedit langsung di folder utama; opsi "satu folder bersama" kini hanya dengan izin eksplisit Mas Wondho. Tujuan: mencegah satu sesi meng-commit pekerjaan sesi lain. Terapkan: `install.ps1` / sync masing-masing agent, lalu sesi baru.
+
 ### Ditambahkan
 - **`imagegen`** (dari `openai/codex` `codex-rs/skills/src/assets/samples/imagegen`, Apache-2.0): generate/edit gambar raster via API image OpenAI — skrip `image_gen.py` + `remove_chroma_key.py`, referensi prompting/image-api/cli (12 file). Terdaftar di upstream-manifest (commit `0ebe69a`).
 - **`video-shotcraft`** (dari `Vincentwei1021/video-shotcraft` main, Apache-2.0, ~24k stars): video produk sinematik dengan Remotion — 124 shot recipe cards, beat sync, sound design, Motion Workbench, export JianYing/CapCut CN (1.499 file, 65 MB; folder `.github` upstream di-skip). Terdaftar di upstream-manifest.

@@ -117,9 +117,10 @@ Urusan Git adalah keputusan Mas Wondho, bukan penutup otomatis task. Berlaku di 
 
 Satu project bisa dijalankan beberapa sesi sekaligus. Agar sesi A tidak menyentuh/melanjutkan pekerjaan sesi B:
 
+- **WAJIB worktree per sesi**: di project Git, setiap sesi WAJIB bekerja di worktree + branch sendiri — jalankan `scripts/worktree-baru.ps1` di awal sesi sebelum mengedit apa pun. DILARANG mengedit langsung di folder utama. Pengecualian hanya bila Mas Wondho memintanya eksplisit atau project bukan repo Git.
 - **WAJIB deklarasi scope di respons pertama**: sesi ini hanya mengerjakan [fitur X] di [folder/file Y]. Gunakan template pembatas scope dari [scripts/worktree-baru.ps1](scripts/worktree-baru.ps1) (di-generate bersama worktree).
 - **Git worktree = solusi utama** untuk pekerjaan paralel yang benar-benar terpisah: `scripts/worktree-baru.ps1` membuat folder + branch terpisah per fitur. Buka folder worktree sebagai workspace terpisah — file dan memory project otomatis terisolasi.
-- **Kalau tetap satu folder** (worktree tidak memungkinkan): perubahan working tree yang di luar scope deklarasi adalah milik sesi lain — DILARANG dibaca, dilanjutkan, ditanyakan, atau di-commit. `git status`/`git diff` hanya untuk file dalam scope sendiri.
+- **Kalau tetap satu folder** (hanya dengan izin eksplisit Mas Wondho): perubahan working tree yang di luar scope deklarasi adalah milik sesi lain — DILARANG dibaca, dilanjutkan, ditanyakan, atau di-commit. `git status`/`git diff` hanya untuk file dalam scope sendiri.
 - **Satu sesi satu branch, satu scope.** Bila Mas Wondho meminta commit, commit per path dalam scope sendiri (`git add <path>`, bukan `git add .`). Perubahan menggantung milik sesi lain DILARANG di-commit, di-push, atau di-stash tanpa persetujuan pemiliknya.
 - **Dokumen beri nama per fitur**: `plan-[nama-fitur].md`, jangan nama generik yang bisa tertukar antar sesi.
 - **Memory project beri label fitur**: `## [tanggal] [Fitur X] ...` supaya entri sesi lain tidak terbaca sebagai tugas sendiri.

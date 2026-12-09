@@ -213,9 +213,10 @@ Urusan Git adalah keputusan Mas Wondho, bukan penutup otomatis task. Berlaku di 
 
 Satu project bisa dijalankan beberapa sesi sekaligus. Agar sesi A tidak menyentuh/melanjutkan pekerjaan sesi B:
 
+- **WAJIB worktree per sesi**: di project Git, setiap sesi WAJIB bekerja di worktree + branch sendiri — jalankan `scripts/worktree-baru.ps1` di awal sesi sebelum mengedit apa pun. DILARANG mengedit langsung di folder utama. Pengecualian hanya bila Mas Wondho memintanya eksplisit atau project bukan repo Git.
 - **WAJIB deklarasi scope di respons pertama**: sesi ini hanya mengerjakan [fitur X] di [folder/file Y].
 - **Git worktree = solusi utama** untuk pekerjaan paralel: `scripts/worktree-baru.ps1 -Fitur "nama-fitur"` (di repo trae-skills) membuat folder + branch terpisah per fitur; jalankan sesi Codex di folder worktree itu.
-- **Satu folder tetap dipakai bersama**: perubahan working tree di luar scope deklarasi adalah milik sesi lain — DILARANG dibaca, dilanjutkan, ditanyakan, atau di-commit. `git status`/`git diff` hanya untuk file dalam scope sendiri.
+- **Satu folder tetap dipakai bersama (hanya dengan izin eksplisit Mas Wondho)**: perubahan working tree di luar scope deklarasi adalah milik sesi lain — DILARANG dibaca, dilanjutkan, ditanyakan, atau di-commit. `git status`/`git diff` hanya untuk file dalam scope sendiri.
 - **`codex exec` (headless) tanpa interaksi**: wajib pakai folder worktree sendiri atau scope file eksplisit di prompt — tidak ada checkpoint untuk menyelamatkan tabrakan.
 - **Satu sesi satu branch, satu scope.** Bila Mas Wondho meminta commit, commit per path (`git add <path>`, bukan `git add .`). Perubahan menggantung milik sesi lain DILARANG di-commit, di-push, atau di-stash tanpa persetujuan pemiliknya. Dokumen dinamai per fitur: `plan-[nama-fitur].md`.
 

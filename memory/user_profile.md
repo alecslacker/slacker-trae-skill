@@ -20,6 +20,7 @@
 - Strategi routing model: model murah/gratis untuk task ringan-menengah, model kuat untuk task kompleks. Mas Wondho sadar sendiri jam penggunaan model — TIDAK perlu diingatkan aturan jam di rules.
 - Keyword kontrol: KERJAKAN, LANJUT, ULTRATHINK, KONSUL, SKIP PLAN, REVISION, EXPLAIN, Stop, Undo.
 - Git hanya saat diminta: tanpa instruksi eksplisit, agent TIDAK commit/push/deploy dan TIDAK menawarkannya tiap akhir respons (rules v2.1, 2026-12-08).
+- Worktree wajib per sesi: di project Git, setiap sesi bekerja di worktree + branch sendiri (`scripts/worktree-baru.ps1`), bukan folder utama — mencegah satu sesi meng-commit pekerjaan sesi lain (rules v2.2, 2026-12-08).
 
 ## 4. Langganan AI Aktif
 - Z.ai GLM Coding Plan **Max-Monthly Legacy V2**: $80/bln (Max $160 × 50% Migration Discount, harga TERKUNCI — jangan ganti plan), auto-renew aktif.
