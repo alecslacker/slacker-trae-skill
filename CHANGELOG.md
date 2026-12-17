@@ -16,7 +16,12 @@ Total skill: **457** (48 kurasi + 94 plugin + 315 GitHub).
   - `WenyuChiou/antigravity-delegate` `26d5380` (2026-12-16): `antigravity-delegate` (1).
 - `upstream-manifest.json`: +5 entri (total 21). `skills/INVENTORY.md` diregenerasi via `update-inventory.ps1`; marker skill-count di 9 dokumen ikut 457.
 - README: baris keluarga ai-research-skills di tabel Komponen Utama.
-- Sinkron ke TRAE, Claude Code, ZCode, Codex — `verify-sync.ps1` lulus.
+- Sinkron ke TRAE, Claude Code, Z Code, Codex — `verify-sync.ps1` lulus.
+
+### Runtime research-hub (opsional)
+- `research-hub-pipeline[mcp]` 1.12.5 dipasang di venv terisolasi `C:\Users\alecs\research-hub-venv` + `scripts/install-research-hub.ps1` (dry-run default; `-Apply`, `-Register`, `-Doctor`). Alasan isolasi: `C:\Python312\Scripts` read-only untuk user non-admin, dan `mcp 2.x` dari paket ini menimpa `mcp 1.x` global → `mcp-server-time` rusak (sempat terjadi, 41 paket user-site di-uninstall, PATH user dibersihkan).
+- Config `%LOCALAPPDATA%\research-hub\research-hub\config.json` (persona `analyst`), vault `C:\Users\alecs\knowledge-base`.
+- MCP `research-hub` (`research-hub.exe serve`) terdaftar di TRAE, TRAE SOLO, Z Code, Claude Code; handshake JSON-RPC terverifikasi (`initialize OK`, 94 tools). `research-hub doctor`: 20 OK, 2 `[!!]` wajar untuk vault kosong (`dedup_index`, `nlm_session`).
 
 ## [v26.12.08] — 2026-12-08
 

@@ -192,6 +192,27 @@ Script juga mengatur env user permanen (`GHIDRA_INSTALL_DIR`, `JAVA_HOME`, `REA_
 
 ---
 
+## Runtime research-hub (Skill ai-research-skills)
+
+18 skill keluarga `ai-research-skills` butuh runtime Python `research-hub-pipeline[mcp]` untuk MCP `research-hub` (94 tool: paper, cluster, quote, draft, Zotero, NotebookLM). Runtime dipasang di **venv terisolasi** — jangan install global: `C:\Python312\Scripts` tidak bisa ditulis user non-admin, dan paket `mcp 2.x` miliknya menimpa `mcp 1.x` global sehingga `mcp-server-time` rusak.
+
+```powershell
+.\scripts\install-research-hub.ps1                  # dry-run
+.\scripts\install-research-hub.ps1 -Apply -Register # venv + install + daftar MCP ke 4 agent
+.\scripts\install-research-hub.ps1 -Doctor          # health check
+```
+
+| Item | Lokasi |
+|------|--------|
+| Venv + CLI | `C:\Users\alecs\research-hub-venv` (`research-hub.exe`, `research-hub-mcp.exe`) |
+| Config | `%LOCALAPPDATA%\research-hub\research-hub\config.json` (persona `analyst`) |
+| Vault Obsidian | `C:\Users\alecs\knowledge-base` |
+| MCP `research-hub` | terdaftar di TRAE, TRAE SOLO, Z Code, Claude Code (`research-hub.exe serve`) |
+
+Opsional (belum dikonfigurasi): kredensial Zotero API, login NotebookLM (`nlm_session`), extra Playwright. Vault masih kosong → `dedup_index: Empty` di `research-hub doctor` normal sampai ada catatan.
+
+---
+
 ## Pantau Update Skill Upstream
 
 Skill dari repo eksternal (antislop, design-taste-frontend, blog multilingual, ai-research-skills) tidak update sendiri — pantau lewat manifest:
@@ -213,6 +234,7 @@ Cara kerja: `upstream-manifest.json` mencatat repo sumber + versi terakhir yang 
 | Dependensi blog (`textstat`, `beautifulsoup4`) | Dipasang per komputer | `C:\Python312\python.exe -m pip install --user textstat beautifulsoup4` |
 | Server MCP (Context7, zai-vision, dll) | Dikelola TRAE per komputer | Aktifkan manual di pengaturan TRAE |
 | Kredensial 9router (`~/.9router/env`) | Rahasia, sengaja di luar repo | Buat file berisi `NINEROUTER_URL` dan `NINEROUTER_KEY`, lalu jalankan `install-imagegen.ps1 -Apply` dan `register-imagegen.ps1 -Apply` |
+| Runtime research-hub (venv) | Diisolasi per komputer agar `mcp 2.x` tidak menimpa `mcp 1.x` global | `.\scripts\install-research-hub.ps1 -Apply -Register` |
 
 ---
 
