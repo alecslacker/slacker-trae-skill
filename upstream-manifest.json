@@ -435,6 +435,66 @@
       "catatan": "Persona toolsmith keamanan DCI (Apache/MIT sesuai LICENSE upstream). Sebelumnya dikira internal; 2026-11-27 ditemukan repo resmi alecslacker/mastermind-skill sebagai sumber kebenaran (header SKILL.md menyebutnya). Di-update ke commit 1b9eb03 (2026-11-27): 16 file termasuk references/buku-besar/* + scripts/verif.py. Artefak graphify-out/ sengaja TIDAK disalin (generated). Klasifikasi berubah dari kurasi internal ke repo GitHub eksternal.",
       "terakhir_dicek": "2026-11-27",
       "upstream_terakhir": "1b9eb03 (2026-11-27)"
+    },
+    {
+      "folder": "research-hub",
+      "repo": "WenyuChiou/research-hub",
+      "metode": "latest_commit",
+      "juga_mencakup": [
+        "research-hub-multi-ai",
+        "research-context-compressor",
+        "research-project-orienter",
+        "literature-triage-matrix",
+        "paper-memory-builder",
+        "paper-summarize",
+        "notebooklm-brief-verifier",
+        "zotero-library-curator",
+        "research-design-helper",
+        "gap-to-topic",
+        "research-workflow-orchestrator",
+        "research-analysis-verifier"
+      ],
+      "catatan": "Keluarga ai-research-skills (MIT, WenyuChiou) — katalog installer di WenyuChiou/ai-research-skills v1.9.5 (2026-12-16). 13 skill research-hub: literatur 3-track, matriks triage, gap-to-topic, design brief Socratic, paper memory claims/figures, verifikasi analisis, orchestrator 8 tahap HITL, kompresi konteks, NotebookLM verifier, kurator Zotero. Install 2026-12-17 dari commit abc21ff (2026-12-16). Skill isi references/ ikut disalin penuh.",
+      "terakhir_dicek": "2026-12-17",
+      "upstream_terakhir": "abc21ff (2026-12-16)"
+    },
+    {
+      "folder": "academic-writing-skills",
+      "repo": "WenyuChiou/academic-writing-skills",
+      "metode": "latest_commit",
+      "juga_mencakup": [
+        "paper-review"
+      ],
+      "catatan": "Keluarga ai-research-skills (MIT, WenyuChiou): academic-writing-skills (outline, draft, audit evidence/prose, release readiness) + paper-review (peer-review memo, modul domain progresif). Install 2026-12-17 dari commit 95f3295 (2026-12-16). Aset contoh + scripts + references ikut disalin.",
+      "terakhir_dicek": "2026-12-17",
+      "upstream_terakhir": "95f3295 (2026-12-16)"
+    },
+    {
+      "folder": "zotero-skills",
+      "repo": "WenyuChiou/zotero-skills",
+      "metode": "latest_commit",
+      "juga_mencakup": [],
+      "catatan": "Keluarga ai-research-skills (MIT, WenyuChiou): CRUD Zotero penuh (search, add, update, tag, trash, merge duplicates, attach PDF) via pyzotero. Helper scripts/zotero_client.py + add_literature.py + config.example.json dari repo ikut disalin (sesuai deploy.ps1 upstream). Install 2026-12-17 dari commit 9313766 (2026-12-03).",
+      "terakhir_dicek": "2026-12-17",
+      "upstream_terakhir": "9313766 (2026-12-03)"
+    },
+    {
+      "folder": "codex-delegate",
+      "repo": "WenyuChiou/codex-delegate",
+      "metode": "latest_commit",
+      "juga_mencakup": [],
+      "catatan": "Keluarga ai-research-skills (MIT, WenyuChiou): delegasi kerja mekanis bounded ke OpenAI Codex CLI (wrapper Bash/PowerShell, result contract, scope check). Install 2026-12-17 dari commit 5b3d101 (2026-12-03).",
+      "terakhir_dicek": "2026-12-17",
+      "upstream_terakhir": "5b3d101 (2026-12-03)"
+    },
+    {
+      "folder": "antigravity-delegate",
+      "repo": "WenyuChiou/antigravity-delegate",
+      "metode": "latest_commit",
+      "juga_mencakup": [],
+      "catatan": "Keluarga ai-research-skills (MIT, WenyuChiou): delegasi kerja mekanis bounded ke Google Antigravity CLI (agy) dengan timeout + scope guard. Install 2026-12-17 dari commit 26d5380 (2026-12-16).",
+      "terakhir_dicek": "2026-12-17",
+      "upstream_terakhir": "26d5380 (2026-12-16)"
     }
   ]
 }

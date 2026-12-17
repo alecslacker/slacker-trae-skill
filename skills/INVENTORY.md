@@ -1,4 +1,4 @@
-﻿# SKILL INVENTORY — 439 Skill (Auto-Generated)
+# SKILL INVENTORY — 457 Skill (Auto-Generated)
 
 > **JANGAN EDIT MANUAL** — di-regenerate oleh scripts/update-inventory.ps1
 > (dipanggil otomatis oleh collect.ps1 step 2.6) tiap ada skill tambah/kurang.
@@ -6,7 +6,7 @@
 > + upstream-manifest.json.
 > Cek update skill GitHub eksternal: .\scripts\check-upstream.ps1
 
-Diperbarui: 2026-12-08 | Total: **439** skill
+Diperbarui: 2026-12-17 | Total: **457** skill
 
 ## Ringkasan Sumber
 
@@ -14,11 +14,11 @@ Diperbarui: 2026-12-08 | Total: **439** skill
 |---|---|---|
 | Kurasi pack / internal | 48 | Manual — skill standalone terkurasi + buatan sendiri |
 | Plugin resmi TRAE | 94 | scripts/export-plugins.ps1 (-Force untuk timpa) |
-| Repo GitHub eksternal | 297 | scripts/check-upstream.ps1 |
+| Repo GitHub eksternal | 315 | scripts/check-upstream.ps1 |
 
 ## Kurasi Pack / Internal (48)
 
-agent-browser, attribution, brand-guidelines, canvas-design, chart-visualization, consulting-analysis, conversion-tracking, data-analysis, electron, events, figma, frontend-design, frontend-skill, gh-cli, git-commit, hook-analyzer-skill, html-deck, html-report, influencer-marketing, laravel-dev, link-building, local-computer-use, local-realtime-translator, marketing-council, marketing-loops, marketing-tools, mcp-builder, obsidian-bases, obsidian-cli, obsidian-markdown, ppt-page, prd-builder, rab-builder, react-native-skills, redis-development, report-generator-skill, report-page, research-guide, reverse-engineer-marketing, screenshot, security-best-practices, shadcn, slides, theme-factory, webapp-testing, web-artifacts-builder, web-design-guidelines, wordpress-dev
+agent-browser, attribution, brand-guidelines, canvas-design, chart-visualization, consulting-analysis, conversion-tracking, data-analysis, electron, events, figma, frontend-design, frontend-skill, gh-cli, git-commit, hook-analyzer-skill, html-deck, html-report, influencer-marketing, laravel-dev, link-building, local-computer-use, local-realtime-translator, marketing-council, marketing-loops, marketing-tools, mcp-builder, obsidian-bases, obsidian-cli, obsidian-markdown, ppt-page, prd-builder, rab-builder, react-native-skills, redis-development, report-generator-skill, report-page, research-guide, reverse-engineer-marketing, screenshot, security-best-practices, shadcn, slides, theme-factory, web-artifacts-builder, web-design-guidelines, webapp-testing, wordpress-dev
 
 ## Plugin Resmi TRAE (94)
 
@@ -120,7 +120,7 @@ TRAE-only tidak diekspor; format: nama skill — plugin asal).
 - writing-plans — superpowers
 - writing-skills — superpowers
 
-## Repo GitHub Eksternal (297)
+## Repo GitHub Eksternal (315)
 
 Sumber + versi tercatat di upstream-manifest.json. Keluarga skill dikelompokkan per repo asal.
 
@@ -273,9 +273,9 @@ Sumber + versi tercatat di upstream-manifest.json. Keluarga skill dikelompokkan 
 - gcp-networking
 - gcp-secret-manager
 - gdpr-compliance
+- git-workflow
 - github-actions
 - gitlab-ci
-- git-workflow
 - gpu-kubernetes-operations
 - gpu-server-management
 - hashicorp-vault
@@ -373,8 +373,8 @@ Sumber + versi tercatat di upstream-manifest.json. Keluarga skill dikelompokkan 
 - analytics
 - aso
 - churn-prevention
-- cold-email
 - co-marketing
+- cold-email
 - community-marketing
 - competitor-profiling
 - competitors
@@ -468,4 +468,37 @@ Sumber + versi tercatat di upstream-manifest.json. Keluarga skill dikelompokkan 
 ### Vincentwei1021/video-shotcraft (main-2026-12-08, dicek 2026-12-08)
 
 - video-shotcraft
+
+### WenyuChiou/academic-writing-skills (95f3295 (2026-12-16), dicek 2026-12-17)
+
+- academic-writing-skills
+- paper-review
+
+### WenyuChiou/antigravity-delegate (26d5380 (2026-12-16), dicek 2026-12-17)
+
+- antigravity-delegate
+
+### WenyuChiou/codex-delegate (5b3d101 (2026-12-03), dicek 2026-12-17)
+
+- codex-delegate
+
+### WenyuChiou/research-hub (abc21ff (2026-12-16), dicek 2026-12-17)
+
+- gap-to-topic
+- literature-triage-matrix
+- notebooklm-brief-verifier
+- paper-memory-builder
+- paper-summarize
+- research-analysis-verifier
+- research-context-compressor
+- research-design-helper
+- research-hub
+- research-hub-multi-ai
+- research-project-orienter
+- research-workflow-orchestrator
+- zotero-library-curator
+
+### WenyuChiou/zotero-skills (9313766 (2026-12-03), dicek 2026-12-17)
+
+- zotero-skills
 

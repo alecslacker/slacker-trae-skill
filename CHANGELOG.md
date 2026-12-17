@@ -3,6 +3,21 @@
 Semua perubahan penting repo ini didokumentasikan di sini.
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/); penomoran versi pakai `vY.M.D` (tanggal rilis) selama repo belum memakai git tag.
 
+## [v26.12.17] — 2026-12-17
+
+Total skill: **457** (48 kurasi + 94 plugin + 315 GitHub).
+
+### Ditambahkan
+- **Keluarga `ai-research-skills` (18 skill, MIT)** dari katalog [WenyuChiou/ai-research-skills](https://github.com/WenyuChiou/ai-research-skills) v1.9.5 — 18 `SKILL.md` berasal dari 5 repo sumber, semuanya disalin utuh termasuk `references/`, `scripts/`, `assets/`:
+  - `WenyuChiou/research-hub` `abc21ff` (2026-12-16): `research-hub`, `research-hub-multi-ai`, `research-context-compressor`, `research-project-orienter`, `literature-triage-matrix`, `paper-memory-builder`, `paper-summarize`, `notebooklm-brief-verifier`, `zotero-library-curator`, `research-design-helper`, `gap-to-topic`, `research-workflow-orchestrator`, `research-analysis-verifier` (13).
+  - `WenyuChiou/academic-writing-skills` `95f3295` (2026-12-16): `academic-writing-skills`, `paper-review` (2).
+  - `WenyuChiou/zotero-skills` `9313766` (2026-12-03): `zotero-skills` (1) + helper `scripts/` + `config.example.json` dari root repo.
+  - `WenyuChiou/codex-delegate` `5b3d101` (2026-12-03): `codex-delegate` (1).
+  - `WenyuChiou/antigravity-delegate` `26d5380` (2026-12-16): `antigravity-delegate` (1).
+- `upstream-manifest.json`: +5 entri (total 21). `skills/INVENTORY.md` diregenerasi via `update-inventory.ps1`; marker skill-count di 9 dokumen ikut 457.
+- README: baris keluarga ai-research-skills di tabel Komponen Utama.
+- Sinkron ke TRAE, Claude Code, ZCode, Codex — `verify-sync.ps1` lulus.
+
 ## [v26.12.08] — 2026-12-08
 
 ### Diubah
